@@ -119,7 +119,7 @@ STRIP6 = [
     ("+0.9%", "BRENT RISES THURSDAY"),
     ("60", "MPH NYC WIND GUSTS"),
     ("1M", "SPACEX ORBITAL MODULES"),
-    ("430", "IN THE DAY'S NEWS"),
+    ("430", "CV90 VEHICLES"),
     ("2M", "BARREL SUPERTANKER"),
 ]
 REGIONS = [("EUROPE", 11, (20, 38, 74)), ("MIDDLE EAST", 10, (176, 30, 36)),
@@ -509,13 +509,13 @@ def render():
     d.text((ax, my0 + 5), "ALSO IN THE WORLD — 24 MORE STORIES", font=mf, fill=NAVY)
     d.line([ax, my0 + 22, W - 8, my0 + 22], fill=NAVY, width=1)
     af = SANS(9)
-    ay = my0 + 28
+    ay = my0 + 26
     for n, bdg, txt in ALSO:
         t = "%d [%s] %s" % (n, bdg, txt)
         assert d.textlength(t, font=af) <= (W - 8 - ax), "ALSO too wide: %s" % t
         d.text((ax, ay), t, font=af, fill=INK)
         track("also", t, (ax, ay, W - 8, ay + 10))
-        ay += 10
+        ay += 9
     # DATE CHECK — red-bordered box
     dy0, dy1 = DC_Y
     d.rectangle([8, dy0, W - 8, dy1], outline=RED, width=2)
